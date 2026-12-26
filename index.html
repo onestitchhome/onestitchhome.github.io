@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One Stitch Home</title>
+<meta name="description" content="Short videos of a tiny Korean home made of yarn, and One Stitch Uploader, the small app that posts them.">
+<link rel="icon" href="icon.jpg"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="home">
+  <div class="room">
+    <img src="bath-dirty.jpg" alt="A tiny crocheted bathroom covered in brown yarn grime">
+    <img class="clean" src="bath-clean.jpg" alt="The same crocheted bathroom, spotless">
+    <span class="edge"></span>
+    <input type="range" min="0" max="100" value="46" aria-label="Slide to clean the bathroom">
+  </div>
+  <div class="story">
+    <header>
+      <h1>One Stitch Home</h1>
+      <p class="lead">A tiny Korean home made of yarn. We clean it and cook in it, stitch by stitch. The foam is yarn. Even the grease is yarn.</p>
+      <p>The videos are made with AI.</p>
+      <nav class="watch" aria-label="Watch">
+        <a href="https://www.youtube.com/@OneStitchHome">Watch on YouTube</a>
+        <a href="https://www.instagram.com/one.stitch.home/">Watch on Instagram</a>
+      </nav>
+    </header>
+    <section>
+      <h2>About One Stitch Uploader</h2>
+      <p>One Stitch Uploader is the small app we use to post our own videos. It runs on our own computer. After we approve a finished video, the app uploads it to our YouTube channel and our Instagram account with its cover, title and caption, then adds the first comment.</p>
+      <p>To do this, it asks for permission to manage our YouTube channel. It is only for One Stitch Home. There is no public sign-up, and it does not collect data from people who watch our videos or visit this page.</p>
+    </section>
+    <footer>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="terms.html">Terms of service</a>
+      <a href="mailto:onestitchhome@gmail.com">onestitchhome@gmail.com</a>
+    </footer>
+  </div>
+</main>
+<script>
+const r=document.querySelector('.room'),i=r.querySelector('input'),f=()=>r.style.setProperty('--w',i.value+'%');
+i.addEventListener('input',f);f();
+</script>
+</body>
+</html>
